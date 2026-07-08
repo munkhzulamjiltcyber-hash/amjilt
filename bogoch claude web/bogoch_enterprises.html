@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bogoch Enterprises</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="topnav">
+  <div class="logo-wrap">
+    <img src="https://i.imgur.com/QzR352X.png" alt="Bogoch Logo" width="75" height="75">
+    
+    <div class="logo-text">BOGOCH <span>ENTERPRISES</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Үйлчилгээ</a></li>
+    <li><a href="#about">Тухай</a></li>
+    <li><a href="#projects">Төслүүд</a></li>
+    <li><a href="#team">Баг</a></li>
+    <li><a href="#contact">Холбоо</a></li>
+  </ul>
+ 
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-bolt-wrap">
+    <svg width="520" height="680" viewBox="0 0 100 130" fill="none"><path d="M65 5L18 68h36L22 125l72-80H58L65 5z" fill="#e8b84b"/></svg>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow"><span></span>Монгол улсын тэргүүлэх цахилгаан компани</div>
+    <h1 class="hero-h"><span class="stroke">ЦАХИЛГААНЫ</span><br><span class="fill">ХҮЧИРХЭГ</span><br><span style="color:var(--txt)">ШИЙДЭЛ</span></h1>
+    <p class="hero-sub"><style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#0d0d14;--ink2:#16161f;--ink3:#1e1e2a;
+  --gold:#e8b84b;--gold2:#c99a32;--wire:#2a2a3a;
+  --txt:#eceae4;--muted:#6e6c7a;
+  --faint:rgba(232,184,75,0.10);--faintb:rgba(232,184,75,0.18);
+  --H:'Syne',sans-serif;--B:'Inter',sans-serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--ink);color:var(--txt);font-family:var(--B);overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:900;display:flex;align-items:center;justify-content:space-between;padding:0 6%;height:68px;background:rgba(13,13,20,0.88);border-bottom:1px solid rgba(232,184,75,0.12);backdrop-filter:blur(14px);transition:box-shadow .3s}
+.logo-wrap{display:flex;align-items:center;gap:10px}
+.logo-bolt{width:28px;height:28px}
+.logo-text{font-family:var(--H);font-size:18px;font-weight:800;letter-spacing:1.5px;color:var(--txt)}
+.logo-text span{color:var(--gold)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.4px;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-btn{background:var(--gold);color:var(--ink);border:none;padding:9px 22px;font-size:13px;font-weight:600;font-family:var(--B);letter-spacing:.3px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);transition:background .2s}
+.nav-btn:hover{background:var(--gold2)}
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 6% 80px;position:relative;overflow:hidden}
+.hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(232,184,75,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(232,184,75,.04) 1px,transparent 1px);background-size:72px 72px}
+.hero-glow{position:absolute;right:-10%;top:50%;transform:translateY(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(232,184,75,.09) 0%,transparent 70%);pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--faint);border:1px solid rgba(232,184,75,.2);padding:7px 18px;font-size:11px;font-weight:500;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:36px}
+.hero-eyebrow span{width:5px;height:5px;background:var(--gold);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+h1.hero-h{font-family:var(--H);font-weight:800;font-size:clamp(56px,9vw,112px);line-height:.92;color:var(--txt);margin-bottom:10px}
+h1.hero-h .stroke{-webkit-text-stroke:1.5px var(--gold);color:transparent}
+h1.hero-h .fill{color:var(--gold)}
+.hero-sub{font-size:17px;line-height:1.75;color:var(--muted);max-width:500px;margin:32px 0 48px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.btn-g{background:var(--gold);color:var(--ink);border:none;padding:15px 36px;font-size:14px;font-weight:600;font-family:var(--B);cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);transition:all .2s}
+.btn-g:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-o{background:transparent;color:var(--txt);border:1px solid rgba(236,234,228,.2);padding:14px 36px;font-size:14px;font-weight:400;font-family:var(--B);cursor:pointer;transition:all .2s}
+.btn-o:hover{border-color:var(--gold);color:var(--gold)}
+.hero-stats{position:absolute;bottom:0;left:0;right:0;display:flex;border-top:1px solid var(--wire)}
+.hstat{flex:1;padding:28px 5%;border-right:1px solid var(--wire)}
+.hstat:last-child{border:none}
+.hstat-n{font-family:var(--H);font-size:44px;font-weight:800;color:var(--gold);line-height:1}
+.hstat-l{font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:5px}
+.hero-bolt-wrap{position:absolute;right:5%;top:50%;transform:translateY(-50%);z-index:1;opacity:.07;pointer-events:none}
+section{padding:110px 6%}
+.tag{font-size:11px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+h2.sh{font-family:var(--H);font-weight:800;font-size:clamp(36px,5vw,62px);line-height:1.05;color:var(--txt);margin-bottom:16px}
+.sh-sub{font-size:17px;color:var(--muted);line-height:1.75;max-width:520px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:60px;flex-wrap:wrap;gap:24px}
+#services{background:var(--ink2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--wire)}
+.svc-card{background:var(--ink2);padding:44px 36px;position:relative;overflow:hidden;transition:background .3s;cursor:default}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc-card:hover{background:#1a1a24}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-n{font-family:var(--H);font-size:64px;font-weight:800;color:var(--faintb);line-height:1;margin-bottom:24px;transition:color .3s}
+.svc-card:hover .svc-n{color:rgba(232,184,75,.35)}
+.svc-ico{margin-bottom:18px}
+.svc-ico svg{width:36px;height:36px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.svc-t{font-family:var(--H);font-size:19px;font-weight:700;color:var(--txt);margin-bottom:12px}
+.svc-d{font-size:14px;color:var(--muted);line-height:1.75}
+#about{background:var(--ink)}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.about-vis{position:relative;height:500px}
+.av-main{position:absolute;inset:0;background:var(--ink3);border:1px solid var(--wire);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.av-circuit{opacity:.12}
+.av-badge{position:absolute;bottom:-20px;right:-20px;width:170px;height:170px;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.avb-n{font-family:var(--H);font-size:52px;font-weight:800;color:var(--ink);line-height:1}
+.avb-l{font-size:11px;color:rgba(13,13,20,.55);font-weight:600;letter-spacing:1px;text-align:center;margin-top:4px}
+.about-pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.pill{background:var(--faint);border:1px solid rgba(232,184,75,.2);color:var(--gold);font-size:11px;font-weight:500;letter-spacing:.8px;padding:5px 14px;text-transform:uppercase}
+.feat-list{display:flex;flex-direction:column;gap:0}
+.feat{display:flex;gap:20px;align-items:flex-start;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.feat:last-child{border:none}
+.feat-ico{width:44px;height:44px;flex-shrink:0;background:var(--faint);border:1px solid rgba(232,184,75,.15);display:flex;align-items:center;justify-content:center;font-size:18px}
+.feat-t{font-size:15px;font-weight:500;color:var(--txt);margin-bottom:5px}
+.feat-d{font-size:13px;color:var(--muted);line-height:1.65}
+#process{background:var(--ink2)}
+.proc-track{display:flex;gap:0;position:relative;margin-top:16px}
+.proc-track::before{content:'';position:absolute;top:26px;left:0;right:0;height:1px;background:linear-gradient(90deg,var(--gold) 0%,rgba(232,184,75,.1) 100%)}
+.proc-step{flex:1;padding-top:60px;position:relative;padding-right:24px}
+.proc-dot{position:absolute;top:18px;left:0;width:16px;height:16px;border:2px solid var(--gold);background:var(--ink2)}
+.proc-dot.active{background:var(--gold)}
+.proc-num{font-family:var(--H);font-size:11px;color:var(--gold);letter-spacing:1px;margin-bottom:12px}
+.proc-t{font-size:15px;font-weight:500;color:var(--txt);margin-bottom:8px}
+.proc-d{font-size:13px;color:var(--muted);line-height:1.65}
+#projects{background:var(--ink)}
+.proj-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:2px;background:var(--wire)}
+.proj-card{background:var(--ink);padding:52px 44px;position:relative;overflow:hidden;transition:background .3s;cursor:default}
+.proj-card:hover{background:var(--ink3)}
+.proj-card.big{grid-row:span 2}
+.proj-label{display:inline-block;background:var(--faint);border:1px solid rgba(232,184,75,.2);color:var(--gold);font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;margin-bottom:28px}
+.proj-t{font-family:var(--H);font-size:28px;font-weight:800;color:var(--txt);line-height:1.15;margin-bottom:14px}
+.proj-card:not(.big) .proj-t{font-size:20px}
+.proj-d{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:28px}
+.proj-metrics{display:flex;gap:32px}
+.pm-v{font-family:var(--H);font-size:26px;font-weight:700;color:var(--gold)}
+.pm-l{font-size:11px;color:var(--muted);margin-top:2px;letter-spacing:.5px}
+.proj-arr{position:absolute;right:40px;bottom:44px;font-size:22px;color:var(--gold);opacity:0;transition:opacity .25s,transform .25s;transform:translateX(-8px)}
+.proj-card:hover .proj-arr{opacity:1;transform:none}
+#team{background:var(--ink2)}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--wire)}
+.tm-card{background:var(--ink2);padding:44px 32px;text-align:center;transition:background .3s}
+.tm-card:hover{background:#1a1a24}
+.tm-av{width:72px;height:72px;border-radius:50%;background:var(--ink);border:1.5px solid var(--wire);display:flex;align-items:center;justify-content:center;font-family:var(--H);font-size:22px;font-weight:800;color:var(--gold);margin:0 auto 20px;transition:border-color .3s}
+.tm-card:hover .tm-av{border-color:var(--gold)}
+.tm-n{font-size:16px;font-weight:500;color:var(--txt);margin-bottom:5px}
+.tm-r{font-size:12px;color:var(--gold);font-weight:500;letter-spacing:.5px}
+.tm-b{font-size:13px;color:var(--muted);line-height:1.6;margin-top:14px}
+#trust{background:var(--ink);padding:80px 6%}
+.trust-inner{text-align:center;margin-bottom:56px}
+.trust-logos{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0;background:var(--wire)}
+.tl-item{flex:1;min-width:160px;padding:32px 24px;background:var(--ink);border-right:1px solid var(--wire);text-align:center;transition:background .3s}
+.tl-item:last-child{border:none}
+.tl-item:hover{background:var(--ink3)}
+.tl-name{font-family:var(--H);font-size:15px;font-weight:700;color:var(--muted);letter-spacing:1px;transition:color .3s}
+.tl-item:hover .tl-name{color:var(--gold)}
+.tl-type{font-size:11px;color:rgba(110,108,122,.6);margin-top:4px;letter-spacing:.5px}
+#contact{background:var(--ink2)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:80px}
+.ci-item{display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.ci-item:last-child{border:none}
+.ci-ico{width:46px;height:46px;flex-shrink:0;background:var(--faint);border:1px solid rgba(232,184,75,.15);display:flex;align-items:center;justify-content:center;font-size:18px}
+.ci-l{font-size:11px;color:var(--gold);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.ci-v{font-size:15px;color:var(--txt)}
+.form-row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:11px;color:var(--muted);letter-spacing:.5px;margin-bottom:7px;font-weight:500}
+.fg input,.fg textarea,.fg select{width:100%;background:var(--ink3);border:1px solid rgba(255,255,255,.08);color:var(--txt);padding:13px 16px;font-size:14px;font-family:var(--B);outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%)}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--gold)}
+.fg textarea{resize:vertical;min-height:110px}
+.fg select option{background:var(--ink3)}
+.sbtn{width:100%;background:var(--gold);color:var(--ink);border:none;padding:15px;font-size:14px;font-weight:600;font-family:var(--B);cursor:pointer;letter-spacing:.3px;display:flex;align-items:center;justify-content:center;gap:10px;transition:all .2s;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.sbtn:hover{background:var(--gold2)}
+.sbtn.ok{background:#2e7d40;color:#fff;cursor:default;clip-path:none}
+footer{background:var(--ink);border-top:1px solid var(--wire);padding:48px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.fl{font-family:var(--H);font-size:20px;font-weight:800;color:var(--txt);letter-spacing:1px}
+.fl span{color:var(--gold)}
+.fc{font-size:12px;color:var(--muted)}
+.flinks{display:flex;gap:24px}
+.flinks a{font-size:12px;color:var(--muted);text-decoration:none;transition:color .2s}
+.flinks a:hover{color:var(--gold)}
+.r{opacity:0;transform:translateY(28px);transition:opacity .65s,transform .65s}
+.r.in{opacity:1;transform:none}
+.r.d1{transition-delay:.1s}.r.d2{transition-delay:.2s}.r.d3{transition-delay:.3s}.r.d4{transition-delay:.4s}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}.about-wrap,.contact-wrap{grid-template-columns:1fr}.about-vis{display:none}.proj-grid{grid-template-columns:1fr}.proj-card.big{grid-row:auto}.team-grid{grid-template-columns:1fr 1fr}.nav-links{display:none}.hero-stats{display:none}.proc-track{flex-direction:column;gap:32px}.proc-track::before{display:none}.proc-step{padding-top:0;padding-left:32px}.proc-dot{top:0;left:0}}
+@media(max-width:580px){.svc-grid,.team-grid{grid-template-columns:1fr}.form-row2{grid-template-columns:1fr}}
+</style>Манай компани нь 2019 онд байгуулагдаж
+Эрчим хүчний тоног төхөөрөмжийн худалдааны
+чиглэлээр үйл ажиллагаа явуулж эхэлсэн ба 2021
+оноос 0.4 – 35 кВ хүртлэх Цахилгаан дамжуулах
+шугам сүлжээ, дэд станц, түүний тоног
+төхөөрөмжийн угсралт болон зураг төслийн
+чиглэлээр үйл ажиллагаагаа өргөжүүлэн ажиллаж
+байна.</p>
+    <div class="hero-actions">
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-n">15+</div><div class="hstat-l">Жилийн туршлага</div></div>
+    <div class="hstat"><div class="hstat-n">400+</div><div class="hstat-l">Гүйцэтгэсэн төсөл</div></div>
+    <div class="hstat"><div class="hstat-n">98%</div><div class="hstat-l">Сэтгэл ханамж</div></div>
+    <div class="hstat"><div class="hstat-n">24/7</div><div class="hstat-l">Авран туслах үйлчилгээ</div></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="sec-head">
+    <div class="r"><div class="tag">Манай үйлчилгээ</div><h2 class="sh">БҮРЭН ХАМРАХ<br>ХҮРЭЭ</h2></div>
+    <p class="sh-sub r d1">Цахилгааны салбарын бүхий л хэрэгцээг олон улсын стандартын дагуу шийдвэрлэнэ.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card r"><div class="svc-n">01</div><div class="svc-ico"><svg viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div class="svc-t">Цахилгаан хангамжийн зураг төсөл</div><div class="svc-d">Орон сууц, оффис, үйлдвэрийн барилгуудад бүрэн цахилгааны утас татах, хуваарилах самбар суурилуулах ажлыг стандартын дагуу гүйцэтгэнэ.</div></div>
+    <div class="svc-card r d1"><div class="svc-n">02</div><div class="svc-ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-4 0v2"/><line x1="12" y1="12" x2="12" y2="16"/></svg></div><div class="svc-t">Цахилгаан дамжуулах шугам, дэд станцын угсралт</div><div class="svc-d">Үйлдвэр, уул уурхайн обьектуудын өндөр хүчдэлийн утас, хүчний самбар, хөдөлгүүрийн удирдлагын систем суурилуулалт.</div></div>
+    <div class="svc-card r d2"><div class="svc-n">03</div><div class="svc-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div><div class="svc-t">Шинэ холболтын зөвлөх үйлчилгээ</div><div class="svc-d">Нарны зайн системийн тооцоолол, суурилуулалт, сүлжээнд холболт. Эрчим хүчний хэмнэлттэй тогтвортой шийдэл.</div></div>
+    <div class="svc-card r d1"><div class="svc-n">04</div><div class="svc-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div class="svc-t">Тоноглолын засвар үйлчилгээ</div><div class="svc-d">Цахилгааны саатал, эвдрэлийн үед хоног шөнөгүй ажиллах авран туслах баг. Хурдан хариу үйлдэл, найдвартай засвар.</div></div>
+    <div class="svc-card r d2"><div class="svc-n">05</div><div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><div class="svc-t">Эрчим хүчний тоноглолын худалдаа</div><div class="svc-d">LED гэрэлтүүлэг, автоматжуулалт, ухаалаг гэрлийн систем. Дотоод болон гадаад гэрэлтүүлгийн бүрэн шийдэл.</div></div>
+    <div class="svc-card r d3"><div class="svc-n">06</div><div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="svc-t">Геодизийн зураглал</div><div class="svc-d">Аянга зайлуулагч, газардуулга, тасралтгүй хангамжийн (UPS) систем. Цахилгааны аюулгүй байдлын баталгаа.</div></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-vis r">
+      <div class="av-main">
+        <svg class="av-circuit" width="360" height="360" viewBox="0 0 360 360" fill="none">
+          <line x1="40" y1="180" x2="320" y2="180" stroke="#e8b84b" stroke-width="1"/>
+          <line x1="180" y1="40" x2="180" y2="320" stroke="#e8b84b" stroke-width="1"/>
+          <line x1="40" y1="100" x2="160" y2="100" stroke="#e8b84b" stroke-width="1"/>
+          <line x1="200" y1="100" x2="320" y2="100" stroke="#e8b84b" stroke-width="1"/>
+          <line x1="40" y1="260" x2="160" y2="260" stroke="#e8b84b" stroke-width="1"/>
+          <line x1="200" y1="260" x2="320" y2="260" stroke="#e8b84b" stroke-width="1"/>
+          <circle cx="180" cy="180" r="40" stroke="#e8b84b" stroke-width="1"/>
+          <circle cx="180" cy="180" r="20" stroke="#e8b84b" stroke-width="1"/>
+          <circle cx="180" cy="100" r="6" fill="#e8b84b" opacity=".6"/>
+          <circle cx="180" cy="260" r="6" fill="#e8b84b" opacity=".6"/>
+          <circle cx="100" cy="180" r="6" fill="#e8b84b" opacity=".6"/>
+          <circle cx="260" cy="180" r="6" fill="#e8b84b" opacity=".6"/>
+          <rect x="68" y="90" width="24" height="20" rx="2" stroke="#e8b84b" stroke-width="1" fill="none"/>
+          <rect x="268" y="90" width="24" height="20" rx="2" stroke="#e8b84b" stroke-width="1" fill="none"/>
+          <rect x="68" y="250" width="24" height="20" rx="2" stroke="#e8b84b" stroke-width="1" fill="none"/>
+          <rect x="268" y="250" width="24" height="20" rx="2" stroke="#e8b84b" stroke-width="1" fill="none"/>
+          <path d="M160 180L170 165L180 195L190 165L200 180" stroke="#e8b84b" stroke-width="1.5" fill="none"/>
+        </svg>
+      </div>
+      <div class="av-badge"><div class="avb-n">15+</div><div class="avb-l">ЖИЛИЙН<br>ТУРШЛАГА</div></div>
+    </div>
+    <div class="r d1">
+      <div class="tag">Богоч Энтерпрайзес</div>
+      <h2 class="sh">ИТГЭЛ,<br>ЧАНАР,<br>НАЙДВАР</h2>
+      <div class="about-pills"><div class="pill">ISO 9001</div><div class="pill">МОНГОСТ</div><div class="pill">24/7 дэмжлэг</div><div class="pill">Баталгааж. ажил</div></div>
+      <div class="feat-list">
+        <div class="feat"><div class="feat-ico">🏆</div><div><div class="feat-t">Эрхэм зорилго</div><div class="feat-d">Хэрэглэгчийн цахилгааны асуудлыг
+          иж бүрэн шийдвэрлэж дэвшилтэт
+          технологид суурилсан чанартай үйлчилгээ
+          үзүүлэх</div></div></div>
+        <div class="feat"><div class="feat-ico">📋</div><div><div class="feat-t">Алсын хараа</div><div class="feat-d">Цахилгаан эрчим хүчний угсралт,
+          зураг төсөл, дагалдах зөвлөх үйлчилгээ
+          үзүүлдэг загвар компани болно.</div></div></div>
+        <div class="feat"><div class="feat-ico">🔋</div><div><div class="feat-t">Үнэт зүйлс</div><div class="feat-d">
+          <ul>
+          <li>Аюулгүй Ажиллагаа</li>
+          <li>Чадварлаг ажилтан</li>
+          <li>Итгэлцэл, түншлэл</li>
+          </ul>
+        </div></div></div>
+        <div class="feat"><div class="feat-ico">📋</div><div><div class="feat-t">Уриа үг</div><div class="feat-d">
+          Сайтар төлөвлөгөөнөөс сайн гүйцэтгэл</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="sec-head"><div class="r"><div class="tag">Ажлын үйл явц</div><h2 class="sh">ХЭРХЭН<br>АЖИЛЛАДАГ ВЭ?</h2></div></div>
+  <div class="proc-track">
+    <div class="proc-step r"><div class="proc-dot active"></div><div class="proc-num">01 — ТАНИЛЦУУЛГА</div><div class="proc-t">Хэрэгцээ тодорхойлох</div><div class="proc-d">Үйлчлүүлэгчтэй уулзаж, обьект дээр очиж хэрэгцээ шаардлагыг нарийвчлан тодорхойлно.</div></div>
+    <div class="proc-step r d1"><div class="proc-dot"></div><div class="proc-num">02 — ТООЦООЛОЛ</div><div class="proc-t">Зураг төсөл боловсруулах</div><div class="proc-d">Инженерийн тооцоолол хийж, зураг төсөл болон үнийн саналыг бэлтгэнэ.</div></div>
+    <div class="proc-step r d2"><div class="proc-dot"></div><div class="proc-num">03 — ГҮЙЦЭТГЭЛ</div><div class="proc-t">Ажил эхлүүлэх</div><div class="proc-d">Батлагдсан стандартын дагуу мэргэжлийн багийн хийгдэх. Явцын тайлан тогтмол өгнө.</div></div>
+    <div class="proc-step r d3"><div class="proc-dot"></div><div class="proc-num">04 — ХҮЛЭЭЛГЭЛТ</div><div class="proc-t">Тест, баталгаажуулалт</div><div class="proc-d">Ажлын чанарыг шалгаж, хэмжилт хийж, баталгааны гэрчилгээтэйгээр хүлээлгэнэ.</div></div>
+    <div class="proc-step r d4"><div class="proc-dot"></div><div class="proc-num">05 — ДЭМЖЛЭГ</div><div class="proc-t">Үргэлжилсэн тусламж</div><div class="proc-d">Хүлээлгэсний дараа баталгааны хугацаанд болон цаашид тогтмол үйлчилгээ үзүүлнэ.</div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="sec-head">
+    <div class="r"><div class="tag">Гүйцэтгэсэн ажлууд</div><h2 class="sh">ТУРШЛАГАТАЙ<br>БАТАЛГАА</h2></div>
+    <p class="sh-sub r d1">400 гаруй амжилттай гүйцэтгэсэн төслийн туршлагатайгаар таны ажлыг хариуцна.</p>
+  </div>
+  <!--project1-->
+  <div class="proj-grid">
+    <div class="proj-card big r"><div class="proj-label">Захиалагч /Транзит жем ХХК</div>
+    <h3 class="proj-t"> Нүүрс ачиж буулгах цэг,засварын газар/гадна цахилгаан/</h3>
+    <p class="proj-d">10/0.4 кВ-ын 630 кВА чадалтай дэд станц, 10 кВ-ын агаарын шугам</p>
+    <div class="proj-metrics"><div><div class="pm-v">2021.12.10</div>
+    <div class="pm-l">Эхэлсэн хугацаа</div></div><div>
+      <div class="pm-v">2022.02.10</div>
+      <div class="pm-l">Дууссан хугацаа</div></div><div>
+        <div class="pm-v">193,000,000</div><div class="pm-l">Төсөвт өртөг</div></div></div><div class="proj-arr">→</div>
+      </div>
+    </div>
+     <!--project2-->
+    <div class="proj-grid">
+      <div class="proj-card big r"><div class="proj-label">Захиалагч /Иргэн Ц.Төгсбаяр/</div>
+      <h3 class="proj-t"> Амины орон сууцны хороолол /гадна цахилгаан/</h3>
+      <p class="proj-d">35 кВ-ын 2.5км цахилгаан дамжуулах агаарын шугам, 800 кВА чадалтай дэд станц</p>
+      <div class="proj-metrics"><div><div class="pm-v">2022.03.15</div>
+      <div class="pm-l">Эхэлсэн хугацаа</div></div><div>
+        <div class="pm-v">2022.05.20</div>
+        <div class="pm-l">Дууссан хугацаа</div></div><div>
+          <div class="pm-v">232,000,000</div><div class="pm-l">Төсөвт өртөг</div></div></div><div class="proj-arr">→</div>
+        </div>
+      </div>
+       <!--project3-->
+      <div class="proj-grid">
+        <div class="proj-card big r"><div class="proj-label">Захиалагч /Гобиресурс хилл
+          ХХК/</div><h3 class="proj-t"> Орон сууцны хороолол
+            /гадна цахилгаан/</h3>
+        <p class="proj-d">10 кВ-ын цахилгаан
+          дамжуулах кабель шугам,
+          400 кВА чадалтай дэд
+          станц</p>
+        <div class="proj-metrics"><div><div class="pm-v">2022.03.01</div>
+        <div class="pm-l">Эхэлсэн хугацаа</div></div><div>
+          <div class="pm-v">2022.04.115</div>
+          <div class="pm-l">Дууссан хугацаа</div></div><div>
+            <div class="pm-v">90,000,000</div><div class="pm-l">Төсөвт өртөг</div></div></div><div class="proj-arr">→</div>
+          </div>
+        </div>
+         <!--project4-->
+        <div class="proj-grid">
+          <div class="proj-card big r"><div class="proj-label">Захиалагч /М СИ ЭС
+            ИНТЕРНЭШНЛ ХХК/</div>
+          <h3 class="proj-t"> Шинэ суурьшлын
+            бүсийн цахилгаан
+            хангамж</h3>
+          <p class="proj-d">0.4 кВ болон 10 кВ-ын
+            ЦДАШ, 250кВА чадалтай
+            дэд станц, авто замын
+            гэрэлтүүлэг</p>
+          <div class="proj-metrics"><div><div class="pm-v">2022.10.03</div>
+          <div class="pm-l">Эхэлсэн хугацаа</div></div><div>
+            <div class="pm-v">202301.10</div>
+            <div class="pm-l">Дууссан хугацаа</div></div><div>
+              <div class="pm-v">148,000,000</div><div class="pm-l">Төсөвт өртөг</div></div></div><div class="proj-arr">→</div>
+            </div>
+          </div>
+           <!--project5-->
+          <div class="proj-grid">
+            <div class="proj-card big r"><div class="proj-label">Захиалагч /Нийгмийн
+              хамгаалал,
+              хөдөлмөрийн яам/</div><h3 class="proj-t">\Хүүхэд, залуучуудын
+                хөгжлийн төв
+                /гадна, дотор
+                цахилгаан/</h3>
+            <p class="proj-d">10 кВ-ын 9.8км цахилгаан
+              дамжуулах агаарын шугам,
+              кабель шугам 400кВА
+              чадалтай дэд станц</p>
+            <div class="proj-metrics"><div><div class="pm-v">2023.01.20</div>
+            <div class="pm-l">Эхэлсэн хугацаа</div></div><div>
+              <div class="pm-v">2023.03.20</div>
+              <div class="pm-l">Дууссан хугацаа</div></div><div>
+                <div class="pm-v">545,780,000</div><div class="pm-l">Төсөвт өртөг</div></div></div><div class="proj-arr">→</div>
+              </div>
+    
+  </div>
+</section>
+
+<section id="team">
+  <div class="sec-head">
+    <div class="r"><div class="tag">Манай баг</div><h2 class="sh">МЭРГЭЖЛИЙН<br>ХАМТ ОЛОН</h2></div>
+    <p class="sh-sub r d1">Туршлагатай инженерүүд болон техникчдийн баг таны төслийг хариуцна.</p>
+  </div>
+  <div class="team-grid">
+    <div class="tm-card r"><div class="tm-av">БД</div><div class="tm-n">Батдорж Дагвадорж</div><div class="tm-r">Гүйцэтгэх захирал</div><div class="tm-b">15 жилийн туршлагатай, 200+ төслийг амжилттай удирдсан цахилгааны инженер.</div></div>
+    <div class="tm-card r d1"><div class="tm-av">ОМ</div><div class="tm-n">Оюунбат Мөнхбаяр</div><div class="tm-r">Ахлах инженер</div><div class="tm-b">Өндөр хүчдэлийн системийн мэргэжилтэн. Аюулгүй байдлын сургагч.</div></div>
+    <div class="tm-card r d2"><div class="tm-av">ТЭ</div><div class="tm-n">Тэмүүлэн Эрдэнэ</div><div class="tm-r">Автоматжуулалтын инженер</div><div class="tm-b">SCADA, PLC программчлал болон ухаалаг системийн мэргэжилтэн.</div></div>
+    <div class="tm-card r d3"><div class="tm-av">НС</div><div class="tm-n">Нарантуяа Сүхбаатар</div><div class="tm-r">Төслийн менежер</div><div class="tm-b">Томоохон дэд бүтцийн төслийг хугацаанд нь дуусгах мэргэжилтэн.</div></div>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="trust-inner r"><div class="tag" style="margin:0 auto 12px">Хамтрагч байгууллагууд</div><h2 class="sh" style="margin:0 auto 8px;text-align:center;font-size:36px">ИТГЭЖ НАЙДАХ<br>ХАМТРАГЧИД</h2></div>
+  <div class="trust-logos r d1">
+    <div class="tl-item"><div class="tl-name">ЭРЧИМ ХҮЧНИЙ ЯАМ</div><div class="tl-type">Засгийн газар</div></div>
+    <div class="tl-item"><div class="tl-name">МАК ГРУПП</div><div class="tl-type">Уул уурхай</div></div>
+    <div class="tl-item"><div class="tl-name">ХАСБАНК</div><div class="tl-type">Санхүүгийн байгууллага</div></div>
+    <div class="tl-item"><div class="tl-name">МН БАРИЛГА</div><div class="tl-type">Барилгын компани</div></div>
+    <div class="tl-item"><div class="tl-name">ГОВЬ ХХК</div><div class="tl-type">Үйлдвэрлэл</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="sec-head">
+    <div class="r"><div class="tag">Холбоо барих</div><h2 class="sh">ОДОО<br>ЭХЭЛЦГЭЭЕ</h2></div>
+    <p class="sh-sub r d1">Үнийн санал болон зөвлөгөө үнэгүй. Манай баг 24 цагийн дотор хариу өгнө.</p>
+  </div>
+  <div class="contact-wrap">
+    <div class="r">
+      <div class="ci-item"><div class="ci-ico">📍</div><div><div class="ci-l">Хаяг</div><div class="ci-v">Хан-Уул дүүрэг Улаанбаатар, Монгол</div></div></div>
+      <div class="ci-item"><div class="ci-ico">📞</div><div><div class="ci-l">Утас</div><div class="ci-v">+976 9900-0000</div></div></div>
+      <div class="ci-item"><div class="ci-ico">✉️</div><div><div class="ci-l">И-мэйл</div><div class="ci-v">info@bogoch.mn</div></div></div>
+      <div class="ci-item"><div class="ci-ico">⏰</div><div><div class="ci-l">Ажлын цаг</div><div class="ci-v">Да–Ба: 08:00–18:00 · Яаралтай: 24/7</div></div></div>
+    </div>
+    <div class="r d1">
+      <div class="form-row2">
+        <div class="fg"><label>Нэр</label><input type="text" id="nm" placeholder="Таны нэр"></div>
+        <div class="fg"><label>Утас</label><input type="tel" id="ph" placeholder="+976"></div>
+      </div>
+      <div class="fg"><label>И-мэйл</label><input type="email" id="em" placeholder="email@example.mn"></div>
+      <div class="fg"><label>Үйлчилгээний төрөл</label>
+        <select id="sv"><option value="">Сонгоно уу...</option><option>Цахилгааны суурилуулалт</option><option>Аж үйлдвэрийн систем</option><option>Нарны эрчим хүч</option><option>24/7 Засвар үйлчилгээ</option><option>Гэрэлтүүлгийн систем</option><option>Хамгаалалтын систем</option><option>Бусад</option></select>
+      </div>
+      <div class="fg"><label>Хүсэлт / Тайлбар</label><textarea id="mg" placeholder="Төслийн тухай дэлгэрэнгүй бичнэ үү..."></textarea></div>
+      <button class="sbtn" id="sb" onclick="send()"><span id="st">Хүсэлт илгээх</span><span>→</span></button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">BOGOCH <span>ENTERPRISES</span></div>
+  <div class="fc">© 2024 Bogoch Enterprises LLC · Бүх эрх хуулиар хамгаалагдсан.</div>
+  <div class="flinks"><a href="#home">Нүүр</a><a href="#services">Үйлчилгээ</a><a href="#projects">Төслүүд</a><a href="#contact">Холбоо</a></div>
+</footer>
+
+<script>
+function scrollTo(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+function send(){
+  const nm=document.getElementById('nm').value;
+  const em=document.getElementById('em').value;
+  if(!nm||!em){alert('Нэр болон и-мэйл хаягаа оруулна уу.');return;}
+  const btn=document.getElementById('sb');
+  document.getElementById('st').textContent='Илгээж байна...';
+  btn.style.cursor='default';
+  setTimeout(()=>{btn.classList.add('ok');btn.innerHTML='<span>✓ Амжилттай илгээлээ! 24 цагийн дотор холбогдно.</span>';btn.onclick=null;},1100);
+}
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});},{threshold:0.08});
+document.querySelectorAll('.r').forEach(el=>obs.observe(el));
+window.addEventListener('scroll',()=>{document.getElementById('topnav').style.boxShadow=scrollY>30?'0 4px 40px rgba(0,0,0,.5)':'none';});
+</script>
+</body>
+</html>
